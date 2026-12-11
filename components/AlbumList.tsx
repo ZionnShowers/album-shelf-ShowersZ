@@ -36,6 +36,7 @@ const AlbumList = () => {
     return (
         <div>
             <GenreFilter search={search} setSearch={setSearch} onSubmit={handleSubmit}/>
+            <p>{matches.length} albums out of {albums.length}</p>
             <ul className="space-y-2">
                 {matches.map((album) => (
                     <AlbumCard key={album.title} title={album.title} artist={album.artist} genre={album.genre} />
