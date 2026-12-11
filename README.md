@@ -2,5 +2,5 @@
 - 12/11/26
 - Album Cover
 - We were supposed to make a website using Next Js that was based around music albums and have buttons that change into different categories.
-- Reviewer: 
-- Review: 
+- Reviewer: Chris Estrada
+- Review: Everything looks like it works and the component loads. The buttons don't work if you don't click on the word in the button so that might be something to fix. Also the page is missing the requirement that the number of albums is displayed at the top and how many of each when each button is clicked. You added an effect to the buttons when the cursor hovers over but you might want to change the effect so it stays when the user clicks on it and the albums load.
